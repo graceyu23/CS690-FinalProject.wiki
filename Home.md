@@ -9,7 +9,7 @@ This project creates a simple, centralized system for Mia to manage appointments
 Mia books a service appointment for a customer, matching stylist availability, skills, and service duration.
 
 **Functional Requirements**
-- **FR1:** Check stylist availability based on the customer's requested day, time, service type, and service duration.
+[- **FR1:** Check stylist availability based on the customer's requested day, time, service type, and service duration.](https://github.com/graceyu23/CS690-FinalProject/issues/1#issue-4769399443)
 - **FR2:** Confirm the appointment time with the customer or suggest an alternative time.
 - **FR3:** Add the appointment and update the salon's schedule.
 - **FR4:** Remove an appointment.
