@@ -10,6 +10,7 @@ Mia books a service appointment for a customer, matching stylist availability, s
 
 **Functional Requirements**
 [- **FR1:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/1#issue-4769399443)
+
 [- **FR2:** Confirm or suggest appointment time.](https://github.com/graceyu23/CS690-FinalProject/issues/2#issue-4769429003)
 [- **FR3:** Add the appointment and update the salon's schedule.]
 - **FR4:** Remove an appointment.
