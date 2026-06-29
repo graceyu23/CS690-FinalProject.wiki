@@ -49,9 +49,9 @@ Mia adds customer information, views customer details, updates prepaid balances 
 **Functional Requirements:**
 - **FR1:** Add customer information, including name and contact details.
 - **FR2:** Display customer information.
-- **FR3:** Update customer prepaid balance after each appointment.
-- **FR3:** Save each update to a file under each customer's name
-- **FR4:** Send a reminder when the customer's prepaid balance falls below a certain amount.
+- **FR4:** Update customer prepaid balance after each appointment.
+- **FR5:** Save each update to a file under each customer's name
+- **FR6:** Send a reminder when the customer's prepaid balance falls below a certain amount.
 
 **Non-Functional Requirements:**
 - **FR1:** The system shall allow Mia to set a custom low-balance threshold per customer or globally.
