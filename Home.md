@@ -20,7 +20,7 @@ Mia books a service appointment for a customer, matching stylist availability, s
 
 [*  **FR5:** Change appointment details, including time and service types.](https://github.com/graceyu23/CS690-FinalProject/issues/5#issue-4769733055)
 
-[*  **FR6:** Display customer information and prepaid package balance(if any)]()
+[*  **FR6:** Display customer information and prepaid package balance.](https://github.com/graceyu23/CS690-FinalProject/issues/6#issue-4769741225)
 
 **Non-Functional Requirements:**
 
@@ -31,6 +31,7 @@ Mia adds, removes, updates, and views stylist information to ensure accurate sch
 
 
 **Functional Requirements**
+
 [* **FR1:** Add stylist information](https://github.com/graceyu23/CS690-FinalProject/issues/8#issue-4773422436)
 
 [* **FR2:** Set a stylist as inactive.](https://github.com/graceyu23/CS690-FinalProject/issues/9#issue-4773454986)
