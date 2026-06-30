@@ -25,7 +25,7 @@ Before closing, Mia reviews the day. Stylist availability was unclear, one servi
 
 
 # Business Requirement
-This project creates a simple, centralized system for Mia to manage appointments, stylists, services, supplies, and prepaid packages at her hair salon.
+This project creates a simple, centralized system for Mia to manage appointments, stylists, services, supplies, and prepaid packages at her hair salon. This will help improve efficiency of the team, customer experience and the business development of the salon.
 
 # Use Cases
 
