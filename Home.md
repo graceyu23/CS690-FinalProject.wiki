@@ -33,7 +33,7 @@ Mia adds, removes, updates, and views stylist information to ensure accurate sch
 **Functional Requirements**
 [* **FR1:** Add stylist information](https://github.com/graceyu23/CS690-FinalProject/issues/8#issue-4773422436)
 
-[* **FR2:** Remove a stylist.](https://github.com/graceyu23/CS690-FinalProject/issues/9#issue-4773454986)
+[* **FR2:** Set a stylist as inactive.](https://github.com/graceyu23/CS690-FinalProject/issues/9#issue-4773454986)
 
 [* **FR3:** Change stylist information.](https://github.com/graceyu23/CS690-FinalProject/issues/10#issue-4773461063)
 
