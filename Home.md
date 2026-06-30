@@ -10,15 +10,15 @@ Mia books a service appointment for a customer, matching stylist availability, s
 
 **Functional Requirements**
 
-[- **FR1:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/1#issue-4769399443)
+[*  **FR1:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/1#issue-4769399443)
 
-[- **FR2:** Confirm or suggest appointment time.](https://github.com/graceyu23/CS690-FinalProject/issues/2#issue-4769429003)
+[*  **FR2:** Confirm or suggest appointment time.](https://github.com/graceyu23/CS690-FinalProject/issues/2#issue-4769429003)
 
-[- **FR3:** Add the appointment and update the salon's schedule.](https://github.com/graceyu23/CS690-FinalProject/issues/3#issue-4769704832)
+[*  **FR3:** Add the appointment and update the salon's schedule.](https://github.com/graceyu23/CS690-FinalProject/issues/3#issue-4769704832)
 
-[- **FR4:** Remove an appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/4#issue-4769722674)
+[*  **FR4:** Remove an appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/4#issue-4769722674)
 
-[- **FR5:** Change appointment details, including time and service types.](https://github.com/graceyu23/CS690-FinalProject/issues/5#issue-4769733055)
+[*  **FR5:** Change appointment details, including time and service types.](https://github.com/graceyu23/CS690-FinalProject/issues/5#issue-4769733055)
 
 [- **FR6:** Display customer information and prepaid package balance(if any)]()
 
@@ -28,6 +28,7 @@ Mia books a service appointment for a customer, matching stylist availability, s
 
 ## UC2: Manage Stylists
 Mia adds, removes, updates, and views stylist information to ensure accurate scheduling and skill-based appointment matching.
+
 
 **Functional Requirements**
 [- **FR1:** Add stylist information](https://github.com/graceyu23/CS690-FinalProject/issues/8#issue-4773422436)
