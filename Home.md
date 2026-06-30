@@ -1,5 +1,20 @@
 Welcome to the CS690-FinalProject wiki!
 
+# Project Scenario
+## A Day in the Life of Mia
+**MORNING**
+Mia opens a small hair salon. A customer calls asking for a haircut and color appointment, but Mia is not sure which stylists are available for a long service. “Appointments need to match stylist availability and service duration,” she thinks.
+**LATE MORNING**
+A stylist tells Mia they can do haircuts but not color treatments. Mia realizes she needs to match customers with stylists based on service skills. “Not every stylist should be assigned to every service,” she says.
+**LUNCH**
+A customer arrives for highlights, but the salon is almost out of toner. Mia checks the supply cabinet and finds the inventory list is outdated. “Supplies should be checked before confirming color services,” she thinks.
+**AFTERNOON**
+A customer asks whether they still have a prepaid package for three blowouts. Mia searches through old notes and cannot find a clear answer. “Prepaid service balances need to be tracked,” she says.
+**EVENING**
+Before closing, Mia reviews the day. Stylist availability was unclear, one service needed special skills, toner inventory was low, and a prepaid balance was hard to find. “We need a simple way to manage appointments, stylists, services, supplies, and prepaid packages,” she thinks.
+ 
+
+
 # Business Requirement
 This project creates a simple, centralized system for Mia to manage appointments, stylists, services, supplies, and prepaid packages at her hair salon.
 
