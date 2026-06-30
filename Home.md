@@ -9,6 +9,7 @@ This project creates a simple, centralized system for Mia to manage appointments
 Mia books a service appointment for a customer, matching stylist availability, skills, and service duration.
 
 **Functional Requirements**
+
 [- **FR1:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/1#issue-4769399443)
 
 [- **FR2:** Confirm or suggest appointment time.](https://github.com/graceyu23/CS690-FinalProject/issues/2#issue-4769429003)
@@ -22,6 +23,7 @@ Mia books a service appointment for a customer, matching stylist availability, s
 [- **FR6:** Display customer information and prepaid package balance(if any)]()
 
 **Non-Functional Requirements:**
+
 [- **NFR1:** Authorized access only](https://github.com/graceyu23/CS690-FinalProject/issues/7#issue-4773412128)
 
 ## UC2: Manage Stylists
@@ -49,7 +51,7 @@ Mia views current stock levels, receives low-stock warnings, and updates invento
 
 [- **FR1:** Display current inventory.](https://github.com/graceyu23/CS690-FinalProject/issues/13#issue-4773478202)
 
-[- **FR2:** Send low-stock reminders.] (https://github.com/graceyu23/CS690-FinalProject/issues/14#issue-4773480690)
+[- **FR2:** Send low-stock reminders.](https://github.com/graceyu23/CS690-FinalProject/issues/14#issue-4773480690)
 
 [- **FR3:** Update inventory when new supplies are added.](https://github.com/graceyu23/CS690-FinalProject/issues/15#issue-4773483834)
 
