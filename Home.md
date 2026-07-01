@@ -133,7 +133,7 @@ User Interface: The UI will be console-based (Command Line Interface).
 The project must be built using the latest version of .NET (currently .NET 10).
 
 # # Prototype
-https://excalidraw.com/#json=IzjeQLb_upBpWeHAluPXj,W7akDue5i8Gsa1PxLKIPvA 
+![alt](https://excalidraw.com/#json=Pmw-yOY07-D3m9F-D6sUf,YV_GYbxwldv4wBDMDYbf7g)
 
 
 # Prioritization
