@@ -107,3 +107,22 @@ Mia adds customer information, views customer details, updates prepaid balances 
 [* **NFR1:** Set a custom low-balance threshold.](https://github.com/graceyu23/CS690-FinalProject/issues/23#issue-4773571549)
 [* **NFR2:** Display a customer's prepaid balance during appointment booking.](https://github.com/graceyu23/CS690-FinalProject/issues/24#issue-4773580015)
 
+## UC5: Manage Service Offerings
+Mia manages the salon's service menu, including service names, descriptions, durations, prices, and required stylist skill levels to ensure accurate appointment scheduling and pricing.
+
+**Functional Requirements:**
+
+* [FR1: Add a new service to the service menu.](link)
+
+* [FR2: Remove a service from the service menu.](link)
+
+* [FR3: Update service details (name, description, duration, price, required skill level).](link)
+
+* [FR4: Display all available services.](link)
+
+* [FR5: Display services filtered by stylist skill level.](link)
+
+* [FR6: Associate required supplies with each service.](link)
+
+**Non-Functional Requirements:**
+* [NFR3: Service duration and pricing changes must be reflected in future appointments only.](link)
