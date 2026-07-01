@@ -126,3 +126,67 @@ Mia manages the salon's service menu, including service names, descriptions, dur
 
 **Non-Functional Requirements:**
 * [NFR1: Service duration and pricing changes must be reflected in future appointments only.](https://github.com/graceyu23/CS690-FinalProject/issues/30#issue-4781867884)
+
+# Constraints
+
+User Interface: The UI will be console-based (Command Line Interface).
+The project must be built using the latest version of .NET (currently .NET 10).
+
+# Prioritization
+
+## High Priority  
+These features enable the salon's primary revenue-generating activities (booking appointments), manage the core business entities (stylists, services, customers), and ensure critical operational visibility (inventory). Without these, the system cannot function as intended.
+
+UC1 - Book an Appointment:
+FR1: Check stylist availability.
+FR2: Confirm or suggest appointment time.
+FR3: Add the appointment and update the salon's schedule.
+FR4: Remove an appointment.
+FR5: Change appointment details, including time and service types.
+NFR1: Authorized access only.
+
+UC2 - Manage Stylists:
+FR1: Add stylist information.
+FR2: Set a stylist as inactive.
+FR3: Change stylist information.
+
+UC3 Manage Inventory:
+FR1: Display current inventory.
+FR2: Send low-stock reminders.
+FR3: Update inventory when new supplies are added.
+
+UC4 Manage Prepaid Packages:
+FR1: Add customer information.
+FR2: Display customer information.
+FR3: Update customer prepaid balance.
+FR4: Save each update.
+
+UC5 Manage Service Offerings:
+FR1: Add a new service to the service menu.
+FR2: Remove a service from the service menu.
+FR4: Display all available services.
+FR5: Display services filtered by stylist skill level.
+NFR1: Service duration and pricing changes must be reflected in future appointments only.
+
+## Medium Priority 
+These features add polish, improve user experience, and handle edge cases. While they are important for a complete system, the core business operations can continue without them initially They are the next layer of development after the high-priority items are stable.
+
+UC1 - Book an Appointment:
+FR6: Display customer information and prepaid package balance.
+
+UC2 - Manage Stylists:
+FR4: Display stylist information.
+NFR1: Support up to 20 stylist profiles.
+
+UC3 - Manage Inventory:
+FR4: Add a new type of supply.
+NFR1: Set custom low-stock thresholds.
+
+UC4 - Manage Prepaid Packages:
+FR5: Send a low balance reminder.
+NFR1: Set a custom low-balance threshold.
+NFR2: Display a customer's prepaid balance during appointment booking.
+
+UC5 - Manage Service Offerings:
+FR3: Update service details (name, description, duration, price, required skill level).
+FR6: Associate required supplies with each service.
