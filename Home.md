@@ -112,17 +112,17 @@ Mia manages the salon's service menu, including service names, descriptions, dur
 
 **Functional Requirements:**
 
-* [FR1: Add a new service to the service menu.](link)
+* [FR1: Add a new service to the service menu.](https://github.com/graceyu23/CS690-FinalProject/issues/25#issue-4781845348)
 
-* [FR2: Remove a service from the service menu.](link)
+* [FR2: Remove a service from the service menu.](https://github.com/graceyu23/CS690-FinalProject/issues/26#issue-4781849301)
 
-* [FR3: Update service details (name, description, duration, price, required skill level).](link)
+* [FR3: Update service details (name, description, duration, price, required skill level).](https://github.com/graceyu23/CS690-FinalProject/issues/27#issue-4781851483)
 
-* [FR4: Display all available services.](link)
+* [FR4: Display all available services.](https://github.com/graceyu23/CS690-FinalProject/issues/28#issue-4781857087)
 
-* [FR5: Display services filtered by stylist skill level.](link)
+* [FR5: Display services filtered by stylist skill level.](https://github.com/graceyu23/CS690-FinalProject/issues/29#issue-4781860633)
 
 * [FR6: Associate required supplies with each service.](link)
 
 **Non-Functional Requirements:**
-* [NFR3: Service duration and pricing changes must be reflected in future appointments only.](link)
+* [NFR1: Service duration and pricing changes must be reflected in future appointments only.](https://github.com/graceyu23/CS690-FinalProject/issues/30#issue-4781867884)
