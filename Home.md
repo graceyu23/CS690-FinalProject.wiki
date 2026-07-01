@@ -132,7 +132,7 @@ Mia manages the salon's service menu, including service names, descriptions, dur
 User Interface: The UI will be console-based (Command Line Interface).
 The project must be built using the latest version of .NET (currently .NET 10).
 
-# # Prototype
+# Prototype
 <img width="1424" height="617" alt="image" src="https://github.com/user-attachments/assets/7f29a584-734a-4be9-bc56-268631659579" />
 
 
