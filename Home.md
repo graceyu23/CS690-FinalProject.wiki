@@ -132,6 +132,10 @@ Mia manages the salon's service menu, including service names, descriptions, dur
 User Interface: The UI will be console-based (Command Line Interface).
 The project must be built using the latest version of .NET (currently .NET 10).
 
+# # Prototype
+https://excalidraw.com/#json=IzjeQLb_upBpWeHAluPXj,W7akDue5i8Gsa1PxLKIPvA 
+
+
 # Prioritization
 
 ## High Priority  
