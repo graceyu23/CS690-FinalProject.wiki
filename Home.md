@@ -133,8 +133,7 @@ User Interface: The UI will be console-based (Command Line Interface).
 The project must be built using the latest version of .NET (currently .NET 10).
 
 # Prototype
-<img width="1424" height="617" alt="image" src="https://github.com/user-attachments/assets/7f29a584-734a-4be9-bc56-268631659579" />
-
+<img width="1429" height="622" alt="image" src="https://github.com/user-attachments/assets/5b7a6d48-ae40-447c-84a3-c6771ceae86a" />
 
 # Prioritization
 
