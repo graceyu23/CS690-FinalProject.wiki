@@ -193,3 +193,6 @@ NFR2: Display a customer's prepaid balance during appointment booking.
 UC5 - Manage Service Offerings:
 FR3: Update service details (name, description, duration, price, required skill level).
 FR6: Associate required supplies with each service.
+
+# Domain Model
+[See this Wiki page](https://github.com/graceyu23/CS690-FinalProject/wiki/Domain-Model)
