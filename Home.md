@@ -195,4 +195,5 @@ FR3: Update service details (name, description, duration, price, required skill 
 FR6: Associate required supplies with each service.
 
 # Domain Model
-[See this Wiki page](https://github.com/graceyu23/CS690-FinalProject/wiki/Domain-Model)
+<img width="814" height="465" alt="image" src="https://github.com/user-attachments/assets/a03925d3-856b-42b6-ac3c-49a82c5f305f" />
+[Also see this Wiki page](https://github.com/graceyu23/CS690-FinalProject/wiki/Domain-Model)
