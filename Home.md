@@ -194,6 +194,10 @@ UC5 - Manage Service Offerings:
 FR3: Update service details (name, description, duration, price, required skill level).
 FR6: Associate required supplies with each service.
 
-# Domain Model
-<img width="814" height="465" alt="image" src="https://github.com/user-attachments/assets/a03925d3-856b-42b6-ac3c-49a82c5f305f" />
-[Also see this Wiki page](https://github.com/graceyu23/CS690-FinalProject/wiki/Domain-Model)
+[# Domain Model](https://github.com/graceyu23/CS690-FinalProject/wiki/Domain-Model)
+
+[# Activity Diagram](https://github.com/graceyu23/CS690-FinalProject/wiki/Activity-Diagram)
+
+[# UI Design](https://github.com/graceyu23/CS690-FinalProject/wiki/UI-Design)
+
+[# Architecture Design](https://github.com/graceyu23/CS690-FinalProject/wiki/Architecture-Design)
