@@ -169,7 +169,7 @@ UC1 - Book an Appointment:
 FR4: Display customer information and prepaid package balance.
 
 UC2 - Manage Stylists:
-FR4: Display stylist information.
+FR3: Display stylist information.
 NFR1: Support up to 20 stylist profiles.
 
 UC3 - Manage Inventory:
