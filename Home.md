@@ -140,8 +140,6 @@ UC1 - Book an Appointment:
 FR1: Check stylist availability.
 FR2: Confirm or suggest appointment time.
 FR3: Add the appointment and update the salon's schedule.
-FR4: Remove an appointment.
-FR5: Change appointment details, including time and service types.
 NFR1: Authorized access only.
 
 UC2 - Manage Stylists:
@@ -171,7 +169,7 @@ NFR1: Service duration and pricing changes must be reflected in future appointme
 These features add polish, improve user experience, and handle edge cases. While they are important for a complete system, the core business operations can continue without them initially They are the next layer of development after the high-priority items are stable.
 
 UC1 - Book an Appointment:
-FR6: Display customer information and prepaid package balance.
+FR4: Display customer information and prepaid package balance.
 
 UC2 - Manage Stylists:
 FR4: Display stylist information.
