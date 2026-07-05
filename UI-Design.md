@@ -1,7 +1,7 @@
 # Main Menu
 <img width="457" height="497" alt="image" src="https://github.com/user-attachments/assets/03b32322-beb2-4ed3-aff3-a3378a9709e1" />
 
-# Book and Appointment
+# Book an Appointment
 <img width="342" height="604" alt="image" src="https://github.com/user-attachments/assets/5beb5a62-43a1-4233-8798-c6afc29a5e1a" />
 
 
