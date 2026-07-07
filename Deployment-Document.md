@@ -36,7 +36,7 @@ Run the following command in your terminal to start the program:
 `dotnet run`
 
 
-## Method B Cloud Deployment (GitHub Codespaces)
+## Method B: Cloud Deployment (GitHub Codespaces)
 
 Use this method if you want to deploy the application to a cloud environment without installing .NET SDK locally.
 
