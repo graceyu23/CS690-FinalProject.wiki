@@ -1,5 +1,3 @@
-**Customer Management System – User Manual**
-
 # 1. Introduction
 
 Welcome to the Customer Management System!
