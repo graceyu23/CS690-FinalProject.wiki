@@ -1,4 +1,3 @@
-**Customer Management System – Development Document**
 
 This is a simple C# console app for managing customer data.
 
