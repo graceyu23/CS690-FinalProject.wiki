@@ -1,4 +1,3 @@
-**Customer Management System – Deployment Guide**
 
 This document provides step-by-step instructions for deploying and launching the Customer Management System application on your local machine or in a cloud environment.
 
