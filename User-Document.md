@@ -7,7 +7,9 @@ Once the application is deployed and running, this manual will guide you through
 This program allows you to:
 
 Add new customers (UC4 FR1)
+
 View customer information (UC4 FR2)
+
 Update customer balances (UC4 FR3)
 
 # 2. Accessing the Application
