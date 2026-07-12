@@ -38,13 +38,13 @@ You will be greeted by the Main Menu, which looks like this:
 
 4 – Update Balance: Enter an ID and new balance amount.
 
-5.- Add a new service to the service menu: Enter name, duration, price and products required for the service. 
+5 - Add a new service to the service menu: Enter name, duration, price and products required for the service. 
 
-6. - Remove a service from the service menu: Choose a service by its ID and remove it from the menu. 
+6 - Remove a service from the service menu: Choose a service by its ID and remove it from the menu. 
 
-7. - Update service details:Enter new details for the service name, duration, price and products required. 
+7 - Update service details:Enter new details for the service name, duration, price and products required. 
 
-8. - Display all available services: View all the services added or updated so far. 
+8 - Display all available services: View all the services added or updated so far. 
 
 9 – Exit: Close the program.
 
