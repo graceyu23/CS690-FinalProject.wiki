@@ -1,6 +1,6 @@
 # 1. Introduction
 
-Welcome to the Customer Management System!
+Welcome to Mia's Hair Salon System!
 
 Once the application is deployed and running, this manual will guide you through using its features to help Mia (the hair salon owner) efficiently manage her customer data.
 
@@ -12,14 +12,21 @@ View customer information (UC4 FR2)
 
 Update customer balances (UC4 FR3)
 
+Add a new service to the service menu (UC5 FR1)
+
+Remove a service from the service menu (UC5 FR2)
+
+Update service details (UC5 FR3)
+
+Display all available services.(UC5 FR4) 
+
 # 2. Accessing the Application
 
 After successfully deploying the application ([see the Deployment Guide](https://github.com/graceyu23/CS690-FinalProject/wiki/Deployment-Document)), the program will launch inside your terminal window.
 
 You will be greeted by the Main Menu, which looks like this:
 
-<img width="198" height="103" alt="image" src="https://github.com/user-attachments/assets/85fcb88a-8489-4b21-9d1c-f6802c73cf72" />
-
+<img width="202" height="165" alt="image" src="https://github.com/user-attachments/assets/245fbd34-8704-476e-89c6-d214a837f68d" />
 
 # 3. Menu Options
 
@@ -31,7 +38,15 @@ You will be greeted by the Main Menu, which looks like this:
 
 4 – Update Balance: Enter an ID and new balance amount.
 
-5 – Exit: Close the program.
+5.- Add a new service to the service menu: Enter name, duration, price and products required for the service. 
+
+6. - Remove a service from the service menu: Choose a service by its ID and remove it from the menu. 
+
+7. - Update service details:Enter new details for the service name, duration, price and products required. 
+
+8. - Display all available services: View all the services added or updated so far. 
+
+9 – Exit: Close the program.
 
 
 # 4. Important Rules
@@ -54,7 +69,6 @@ Phone & Email are optional – just press Enter to skip them.
 
 
 <img width="234" height="100" alt="image" src="https://github.com/user-attachments/assets/1e2416aa-2399-41ea-8362-65ef2d7ac9e1" />
-
 
 
 
