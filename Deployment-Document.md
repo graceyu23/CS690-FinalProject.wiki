@@ -19,7 +19,7 @@ A GitHub account – Required for accessing the repository and using the cloud e
 ## Method A: Local Deployment (Terminal)
 
 Go to the release page:
-[click to visit page](https://github.com/graceyu23/CS690-FinalProject/releases/tag/v3.0.0)
+[](https://github.com/graceyu23/CS690-FinalProject/releases/tag/v3.0.0)
 https://github.com/graceyu23/CS690-FinalProject/releases/tag/v3.0.0
 
 Under "Assets", download the file "Source Code (zip)" for your operating system.
