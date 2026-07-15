@@ -1,3 +1,4 @@
+📥 How to Download and Run Mia's Hair Salon App
 
 This document provides step-by-step instructions for deploying and launching the Customer Management System application on your local machine or in a cloud environment.
 
@@ -17,18 +18,21 @@ A GitHub account – Required for accessing the repository and using the cloud e
 
 ## Method A: Local Deployment (Terminal)
 
+Go to the release page:
+[click to visit page](https://github.com/graceyu23/CS690-FinalProject/releases/tag/v3.0.0)
+https://github.com/graceyu23/CS690-FinalProject/releases/tag/v3.0.0
 
-In your terminal, verify .NET installation:
+Under "Assets", download the file "Source Code (zip)" for your operating system.
 
-`dotnet --version`
+Extract (unzip) the downloaded file to a folder on your computer.
 
-Then, clone the repository using Git:
+Open Terminal and navigate to the extracted folder:
 
-`git clone https://github.com/graceyu23/cs690-FinalProject.git`
+`cd "path_to_folder"`
 
-After that, navigate to the FinalProject folder:
+`cd CS690-FinalProject-3.0.0`
 
-`cd cs690-FinalProject/FinalProject`
+`cd FinalProject`
 
 Run the following command in your terminal to start the program:
 
@@ -66,10 +70,12 @@ The application is now running in your browser-based terminal.
 
 To confirm the application has deployed successfully, verify that the terminal displays the following startup menu:
 
---- Menu ---
-1. Add a new customer
-2. Display all customers
-3. Display customer by ID
-4. Update customer balance
+
+=== Welcome ===
+
+1. Customers
+2. Services
+3. Appointments
+4. Stylists
 5. Exit
-Enter your choice (1-5): 
+Choice: 5
