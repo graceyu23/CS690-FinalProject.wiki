@@ -55,7 +55,7 @@ Mia adds, removes, updates, and views stylist information to ensure accurate sch
 
 [* **FR2:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/9#issue-4773454986)
 
-[* **FR3:** Display stylist information.](https://github.com/graceyu23/CS690-FinalProject/issues/11#issue-4773466987)
+[* **FR3:** Display all stylist information.](https://github.com/graceyu23/CS690-FinalProject/issues/11#issue-4773466987)
 
 **Non-Functional Requirements:**
 
