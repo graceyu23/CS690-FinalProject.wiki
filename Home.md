@@ -36,11 +36,12 @@ Mia books a service appointment for a customer, matching stylist availability, s
 
 [*  **FR1:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/1#issue-4769399443)
 
-[*  **FR2:** Confirm or suggest appointment time.](https://github.com/graceyu23/CS690-FinalProject/issues/2#issue-4769429003)
+[*  **FR2:** Add an Appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/2#issue-4769429003)
 
-[*  **FR3:** Add the appointment and update the salon's schedule.](https://github.com/graceyu23/CS690-FinalProject/issues/3#issue-4769704832)
+[*  **FR3:** Remove an Appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/3#issue-4769704832)
 
-[*  **FR4:** Display customer information and prepaid package balance.](https://github.com/graceyu23/CS690-FinalProject/issues/6#issue-4769741225)
+[*  **FR4:** Display all Appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/31)
+
 
 **Non-Functional Requirements:**
 
