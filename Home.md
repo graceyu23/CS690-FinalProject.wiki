@@ -34,13 +34,11 @@ Mia books a service appointment for a customer, matching stylist availability, s
 
 **Functional Requirements**
 
-[*  **FR1:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/1#issue-4769399443)
+[*  **FR1:** Add an Appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/1#issue-4769399443)
 
-[*  **FR2:** Add an Appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/2#issue-4769429003)
+[*  **FR2:** Remove an Appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/2#issue-4769429003)
 
-[*  **FR3:** Remove an Appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/3#issue-4769704832)
-
-[*  **FR4:** Display all Appointment.](https://github.com/graceyu23/CS690-FinalProject/issues/31)
+[*  **FR3:** Display all Appointments.](https://github.com/graceyu23/CS690-FinalProject/issues/3#issue-4769704832)
 
 
 **Non-Functional Requirements:**
@@ -55,7 +53,7 @@ Mia adds, removes, updates, and views stylist information to ensure accurate sch
 
 [* **FR1:** Add stylist information](https://github.com/graceyu23/CS690-FinalProject/issues/8#issue-4773422436)
 
-[* **FR2:** Set a stylist as inactive.](https://github.com/graceyu23/CS690-FinalProject/issues/9#issue-4773454986)
+[* **FR2:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/9#issue-4773454986)
 
 [* **FR3:** Display stylist information.](https://github.com/graceyu23/CS690-FinalProject/issues/11#issue-4773466987)
 
