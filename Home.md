@@ -51,11 +51,11 @@ Mia adds, removes, updates, and views stylist information to ensure accurate sch
 
 **Functional Requirements**
 
-[* **FR1:** Add stylist information](https://github.com/graceyu23/CS690-FinalProject/issues/8#issue-4773422436)
+[* **FR1:** Display all stylists ](https://github.com/graceyu23/CS690-FinalProject/issues/8#issue-4773422436)
 
-[* **FR2:** Check stylist availability.](https://github.com/graceyu23/CS690-FinalProject/issues/9#issue-4773454986)
+[* **FR2:** Find stylists by skill and availability.](https://github.com/graceyu23/CS690-FinalProject/issues/9#issue-4773454986)
 
-[* **FR3:** Display all stylist information.](https://github.com/graceyu23/CS690-FinalProject/issues/11#issue-4773466987)
+[* **FR3:** Add stylist information.](https://github.com/graceyu23/CS690-FinalProject/issues/11#issue-4773466987)
 
 **Non-Functional Requirements:**
 
@@ -91,9 +91,7 @@ Mia adds customer information, views customer details, updates prepaid balances 
 
 [* **FR3:** Update customer balance.](https://github.com/graceyu23/CS690-FinalProject/issues/20#issue-4773552015)
 
-[* **FR4:** Save each update.](https://github.com/graceyu23/CS690-FinalProject/issues/21#issue-4773557612)
-
-[* **FR5:** Send a low balance reminder.](https://github.com/graceyu23/CS690-FinalProject/issues/22#issue-4773561366)
+[* **FR4:** Update customer information.](https://github.com/graceyu23/CS690-FinalProject/issues/21#issue-4773557612)
 
 **Non-Functional Requirements:**
 
@@ -109,13 +107,7 @@ Mia manages the salon's service menu, including service names, descriptions, dur
 
 * [FR2: Remove a service from the service menu.](https://github.com/graceyu23/CS690-FinalProject/issues/26#issue-4781849301)
 
-* [FR3: Update service details (name, description, duration, price, required skill level).](https://github.com/graceyu23/CS690-FinalProject/issues/27#issue-4781851483)
-
-* [FR4: Display all available services.](https://github.com/graceyu23/CS690-FinalProject/issues/28#issue-4781857087)
-
-* [FR5: Display services filtered by stylist skill level.](https://github.com/graceyu23/CS690-FinalProject/issues/29#issue-4781860633)
-
-* [FR6: Associate required supplies with each service.](link)
+* [FR3: Display all services.](https://github.com/graceyu23/CS690-FinalProject/issues/27#issue-4781851483)
 
 **Non-Functional Requirements:**
 * [NFR1: Service duration and pricing changes must be reflected in future appointments only.](https://github.com/graceyu23/CS690-FinalProject/issues/30#issue-4781867884)
